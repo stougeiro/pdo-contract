@@ -15,7 +15,7 @@ interface LogicNodeInterface
 {
     /**
      * The neutral logical operator.
-     * 
+     *
      * @return LogicOperator
      */
     public function operator(): LogicOperator;

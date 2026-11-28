@@ -32,8 +32,8 @@ interface QueryInterface
 {
     /**
      * Whether duplicate rows are folded (SELECT DISTINCT).
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function distinct(): bool;
 
@@ -46,8 +46,8 @@ interface QueryInterface
 
     /**
      * Row filter (WHERE).
-     * 
-     * @return null|GroupNodeInterface 
+     *
+     * @return null|GroupNodeInterface
      */
     public function where(): ?GroupNodeInterface;
 
@@ -60,8 +60,8 @@ interface QueryInterface
 
     /**
      * The pagination strategy: offset or cursor, plus the row cap.
-     * 
-     * @return null|PaginationNodeInterface 
+     *
+     * @return null|PaginationNodeInterface
      */
     public function pagination(): ?PaginationNodeInterface;
 
@@ -74,8 +74,8 @@ interface QueryInterface
 
     /**
      * Row filter applied to groups (HAVING).
-     * 
-     * @return null|GroupNodeInterface 
+     *
+     * @return null|GroupNodeInterface
      */
     public function having(): ?GroupNodeInterface;
 

@@ -13,15 +13,15 @@ interface ConditionNodeInterface
 {
     /**
      * The compared column.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function column(): string;
 
     /**
      * The neutral comparison operator.
-     * 
-     * @return ConditionOperator 
+     *
+     * @return ConditionOperator
      */
     public function operator(): ConditionOperator;
 

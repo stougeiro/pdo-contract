@@ -35,8 +35,8 @@ interface ModelInterface
 {
     /**
      * The table this model is bound to.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function table(): string;
 

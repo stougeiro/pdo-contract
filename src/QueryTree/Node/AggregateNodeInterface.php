@@ -15,22 +15,22 @@ interface AggregateNodeInterface
 {
     /**
      * Output alias of the computed column.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function alias(): string;
 
     /**
      * The aggregation function applied.
-     * 
-     * @return AggregateFunction 
+     *
+     * @return AggregateFunction
      */
     public function operation(): AggregateFunction;
 
     /**
      * Input column. Use "*" for count(*) when no column applies.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function column(): string;
 }

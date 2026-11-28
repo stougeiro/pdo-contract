@@ -27,8 +27,8 @@ interface RawInterface
 
     /**
      * The number of rows affected by a write.
-     * 
-     * @return int 
+     *
+     * @return int
      */
     public function affected(): int;
 
@@ -37,8 +37,8 @@ interface RawInterface
      *
      * Engine-neutral: the driver fills it from RETURNING where the engine
      * supports it, or from the native last-insert-id otherwise.
-     * 
-     * @return null|int|string 
+     *
+     * @return null|int|string
      */
     public function insertedId(): null|int|string;
 }

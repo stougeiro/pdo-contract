@@ -26,15 +26,15 @@ interface ResultInterface
 
     /**
      * The record/affected count semantics described above.
-     * 
-     * @return int 
+     *
+     * @return int
      */
     public function count(): int;
 
     /**
      * Whether the operation itself succeeded.
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function isValid(): bool;
 }

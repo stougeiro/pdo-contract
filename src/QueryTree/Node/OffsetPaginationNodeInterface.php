@@ -11,8 +11,8 @@ interface OffsetPaginationNodeInterface extends PaginationNodeInterface
 {
     /**
      * Number of leading rows to skip, or null for none.
-     * 
-     * @return null|int 
+     *
+     * @return null|int
      */
     public function offset(): ?int;
 }

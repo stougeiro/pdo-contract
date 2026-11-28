@@ -107,7 +107,7 @@ interface QueryTreeBuilderInterface
 
     /**
      * Validates and returns the GROUP BY columns.
-     * 
+     *
      * @param array<int, string> $groupBy
      * @return array<int, string>
      * @throws QueryTreeExceptionInterface

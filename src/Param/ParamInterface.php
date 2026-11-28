@@ -15,15 +15,15 @@ interface ParamInterface
 {
     /**
      * The raw value.
-     * 
-     * @return mixed 
+     *
+     * @return mixed
      */
     public function value(): mixed;
 
     /**
      * The PDO bind type this value is bound as (see ParamType).
-     * 
-     * @return ParamType 
+     *
+     * @return ParamType
      */
     public function type(): ParamType;
 }

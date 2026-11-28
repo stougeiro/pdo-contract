@@ -17,22 +17,22 @@ interface ConfigInterface
 {
     /**
      * The full DSN string (e.g. "mysql:host=…;dbname=…" or "sqlite:/path").
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function dsn(): string;
 
     /**
      * Credential, when the dialect needs one.
-     * 
-     * @return null|string 
+     *
+     * @return null|string
      */
     public function username(): ?string;
 
     /**
      * Credential, when the dialect needs one.
-     * 
-     * @return null|string 
+     *
+     * @return null|string
      */
     public function password(): ?string;
 

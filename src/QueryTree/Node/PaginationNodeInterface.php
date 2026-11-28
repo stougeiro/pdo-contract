@@ -14,8 +14,8 @@ interface PaginationNodeInterface
 {
     /**
      * Maximum number of rows in the page, or null for no cap.
-     * 
-     * @return null|int 
+     *
+     * @return null|int
      */
     public function limit(): ?int;
 }

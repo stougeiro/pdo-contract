@@ -12,8 +12,8 @@ interface CursorPaginationNodeInterface extends PaginationNodeInterface
 {
     /**
      * Opaque resume marker, or null when absent.
-     * 
-     * @return mixed 
+     *
+     * @return mixed
      */
     public function cursor(): mixed;
 }

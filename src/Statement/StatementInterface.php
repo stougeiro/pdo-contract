@@ -40,15 +40,15 @@ interface StatementInterface
 {
     /**
      * The operation this statement performs.
-     * 
-     * @return StatementKind 
+     *
+     * @return StatementKind
      */
     public function kind(): StatementKind;
 
     /**
      * The target table.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function table(): string;
 
@@ -56,15 +56,15 @@ interface StatementInterface
      * The column that identifies the inserted row (the generated key), for an
      * insert. The driver uses it to read the stored record back when the
      * engine lacks native RETURNING and emulation is on. Ignored otherwise.
-     * 
-     * @return string 
+     *
+     * @return string
      */
     public function key(): string;
 
     /**
      * The row selection (WHERE/ORDER/pagination/aggregation), when any.
-     * 
-     * @return null|QueryInterface 
+     *
+     * @return null|QueryInterface
      */
     public function query(): ?QueryInterface;
 

@@ -29,50 +29,50 @@ interface ConnectionInterface
 {
     /**
      * Opens the physical connection. Idempotent.
-     * 
-     * @return void 
+     *
+     * @return void
      */
     public function connect(): void;
 
     /**
      * Whether the physical link is currently open.
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function isConnected(): bool;
 
     /**
      * Closes the physical connection.
-     * 
-     * @return void 
+     *
+     * @return void
      */
     public function disconnect(): void;
 
     /**
      * Opens a transaction on this connection. Throws when unsupported.
-     * 
-     * @return void 
+     *
+     * @return void
      */
     public function begin(): void;
 
     /**
      * Commits the open transaction. Throws when unsupported.
-     * 
-     * @return void 
+     *
+     * @return void
      */
     public function commit(): void;
 
     /**
      * Rolls back the open transaction. Throws when unsupported.
-     * 
-     * @return void 
+     *
+     * @return void
      */
     public function rollback(): void;
 
     /**
      * Whether a transaction is currently open on this connection.
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function inTransaction(): bool;
 

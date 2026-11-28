@@ -13,14 +13,14 @@ interface OrderNodeInterface
 {
     /**
      * The ordered column.
-     * 
+     *
      * @return string
      */
     public function column(): string;
 
     /**
      * The neutral order direction.
-     * 
+     *
      * @return OrderDirection
      */
     public function direction(): OrderDirection;
@@ -28,7 +28,7 @@ interface OrderNodeInterface
     /**
      * Where NULLs sort for this clause, or null to leave it to the engine.
      * The dialect renders it (native NULLS FIRST/LAST when supported).
-     * 
+     *
      * @return null|NullOrdering
      */
     public function nulls(): ?NullOrdering;

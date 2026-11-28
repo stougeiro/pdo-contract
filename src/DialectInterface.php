@@ -35,9 +35,9 @@ interface DialectInterface
      * out of its quotes (e.g. `a"b` -> "a""b"); this is the injection
      * boundary for identifiers. Qualified names are quoted segment by
      * segment ("t"."col") and the wildcard "*" is never quoted.
-     * 
-     * @param string $identifier 
-     * @return string 
+     *
+     * @param string $identifier
+     * @return string
      */
     public function quote(string $identifier): string;
 
@@ -46,9 +46,9 @@ interface DialectInterface
      * Throws DriverExceptionInterface when the operator has no rendering.
      * Ilike/NotIlike render natively (ILIKE) where supported and are
      * emulated (e.g. a lowered LIKE) where they are not.
-     * 
-     * @param ConditionOperator $operator 
-     * @return string 
+     *
+     * @param ConditionOperator $operator
+     * @return string
      */
     public function operator(ConditionOperator $operator): string;
 
@@ -59,9 +59,9 @@ interface DialectInterface
      * limit()/offset() are inlined as validated integers, never bound — the
      * engine's own syntax applies (an offset without a limit still needs a
      * limit clause on some engines).
-     * 
-     * @param null|PaginationNodeInterface $pagination 
-     * @return string 
+     *
+     * @param null|PaginationNodeInterface $pagination
+     * @return string
      */
     public function limitOffset(?PaginationNodeInterface $pagination): string;
 
@@ -69,9 +69,9 @@ interface DialectInterface
      * Renders the NULL-positioning of an ORDER BY clause (e.g. "NULLS LAST"),
      * reading nulls() from the order node. Empty when the node asks for no
      * positioning or the engine leaves it to its default.
-     * 
-     * @param OrderNodeInterface $order 
-     * @return string 
+     *
+     * @param OrderNodeInterface $order
+     * @return string
      */
     public function nulls(OrderNodeInterface $order): string;
 
@@ -79,8 +79,8 @@ interface DialectInterface
      * Whether a case-insensitive LIKE is native (ILIKE), so the compiler can
      * emit it directly; false means the compiler emulates it (e.g. a lowered
      * LIKE). The comparison operator stays bound either way.
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function supportsIlike(): bool;
 
@@ -88,9 +88,9 @@ interface DialectInterface
      * A full ORDER BY item, so NULL positioning can be emulated when the
      * engine lacks a native clause (e.g. rewriting the item with a leading
      * "col IS NULL"). The dialect owns the whole item, not just the suffix.
-     * 
-     * @param OrderNodeInterface $order 
-     * @return string 
+     *
+     * @param OrderNodeInterface $order
+     * @return string
      */
     public function orderClause(OrderNodeInterface $order): string;
 
@@ -99,8 +99,8 @@ interface DialectInterface
      * generated key as "INSERT ... RETURNING col"). False means the driver
      * falls back to the last-insert-id (and, when requested, emulates the
      * returned record with a follow-up select).
-     * 
-     * @return bool 
+     *
+     * @return bool
      */
     public function supportsReturning(): bool;
 
