@@ -41,12 +41,12 @@
         }
     },
     "require": {
-        "php": ">=8.2"
+        "php": "^8.3"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.2"
     },
     "scripts": {
-        "stan": "vendor/bin/phpstan"
+        "stan": "@php vendor/bin/phpstan analyse -c phpstan.neon"
     }
 }
