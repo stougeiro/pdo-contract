@@ -55,11 +55,12 @@ interface StatementInterface
     /**
      * The column that identifies the inserted row (the generated key), for an
      * insert. The driver uses it to read the stored record back when the
-     * engine lacks native RETURNING and emulation is on. Ignored otherwise.
+     * engine lacks native RETURNING and emulation is on. Null when not
+     * applicable (e.g. a select).
      *
-     * @return string
+     * @return null|string
      */
-    public function key(): string;
+    public function key(): ?string;
 
     /**
      * The row selection (WHERE/ORDER/pagination/aggregation), when any.
