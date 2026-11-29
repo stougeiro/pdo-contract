@@ -15,20 +15,20 @@ into SQL through its dialect, delegating the actual execution to the
 Connection (the only place that talks to the native handle); the result comes
 back raw and engine-neutral for the model to standardize.
 
-The pipeline is four stages:
+The layers, from the developer surface to the engine:
 
 ```
-Config
-  │ dsn + keys
-  ▼
-Connection
-  │ PDO + transactions + raw SQL
+Model
+  │ arrays → IR → Result
   ▼
 Driver
   │ IR → SQL (delegates execution)
   ▼
-Model
-  │ arrays → IR → Result
+Connection
+  │ PDO + transactions + raw SQL
+  ▲
+  │ dsn + keys
+Config
 ```
 
 Responsibilities are strictly layered: the **Connection** owns the physical
