@@ -15,6 +15,11 @@ use STDW\Contract\Pdo\QueryTree\Node\PaginationNodeInterface;
  * query tree. The arrays are the caller-facing surface; they lower to the
  * Node\ interfaces. Drivers never see the arrays, only the nodes.
  *
+ * This is a static facade, not an instance contract: it is not injected and
+ * has no per-call state, so implementations expose the operations as static
+ * methods and callers use the concrete class directly. It carries no
+ * polymorphism guarantee.
+ *
  * The facets validate and build one piece at a time; query() assembles the
  * whole QueryInterface the driver consumes. Anything invalid fails fast
  * with QueryTreeExceptionInterface, before the driver is reached.
